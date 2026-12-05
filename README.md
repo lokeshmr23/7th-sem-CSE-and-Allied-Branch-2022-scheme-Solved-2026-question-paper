@@ -92,6 +92,75 @@ Dec 25-Jan 26 Video|[Download link](]()) |
 Dec 25-Jan 26 Answer|[Download link](]()) |
 Dec 25-Jan 26 Video|[Download link](]()) |
 
+### promotional website for **7th Semester AI and ML and DS Branch 
+### Previous Year Solved Questions 
+| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD703 Data Security and Privacy | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714B Business Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714C DATA ENGINEERING AND MLOps | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714D Social Network Analysis | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAI701 Deep Learning and Reinforcement Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAI702 Machine Learning II | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCA701 Deep Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BDS701 PARALLEL PROGRAMMING | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714A SCALABLE DATA SYSTEMS | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCA702 Natural Langague Processing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+
 🚀 How to Use This Repository
 
 Pick a module from the index above and watch the lectures in session order.
