@@ -8,7 +8,7 @@
 Dec 25-Jan 26 Answer|[Download link](]()) |
 Dec 25-Jan 26 Video|[Download link](]()) |
 
-| BCS701 Internet of things | Syllabus [Download link]([])| 
+| BCS701 Internet of things | Syllabus [Download link]([https://drive.google.com/file/d/1VOcVUEUOLYIFQYjjHN5reXeETHen12wd/view?usp=drive_link])| 
 | --- | --- |
 | Dec 25-Jan 26 Question Paper | [Download link](]())|  
 Dec 25-Jan 26 Answer|[Download link](]()) |
