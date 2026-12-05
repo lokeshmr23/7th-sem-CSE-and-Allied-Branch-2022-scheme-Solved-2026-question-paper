@@ -4,9 +4,15 @@
 ### Previous Year Solved Questions 
 | BCG701 Robotic Process Automation Design and Development(UiPath) | Syllabus [Download link]([])| 
 | --- | --- |
-| Dec25-Jan26 Question Paper | [Download link](]())|  
-Dec25-Jan26 Answer|[Download link](]()) |
-Dec25-Jan26 Video|[Download link](]()) |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS701 Internet of things | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
 🚀 How to Use This Repository
 
