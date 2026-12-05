@@ -10,7 +10,11 @@ Dec 25-Jan 26 Video|[Download link](]()) |
 
 | BCS701 Internet of things Syllabus|[Download link](https://drive.google.com/file/d/1VOcVUEUOLYIFQYjjHN5reXeETHen12wd/view?usp=drive_link)| 
 | --- | --- |
-| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+| Text Book | [Download link](https://drive.google.com/file/d/12OzUrHW6kSZAlBn-JzE0YFcss8OQY2se/view?usp=drive_link)|  
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1wiR0m5YQbW5mAqsFJYyuTQ-csyPGenNA/view?usp=drive_link)|  
+June 26-July 26 Answer|[Download link](]()) |
+June 26-July 26 Video|[Download link](]()) |
+| Dec 25-Jan 26 Question Paper | [Download link]()|  
 Dec 25-Jan 26 Answer|[Download link](]()) |
 Dec 25-Jan 26 Video|[Download link](]()) |
 
