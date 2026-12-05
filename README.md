@@ -14,6 +14,84 @@ Dec 25-Jan 26 Video|[Download link](]()) |
 Dec 25-Jan 26 Answer|[Download link](]()) |
 Dec 25-Jan 26 Video|[Download link](]()) |
 
+| BCS702 Parallel Computing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS703 Cryptography and Network Security | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS714A Deep Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS714B Natural Langauge Processing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS714D Big Data Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS755A Introduction to DBMS | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS755B Introduction to Algorithms | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS755C software Engineering | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS755D Sensors and Actuators | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS701 Big Data Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS703 Information and Network Security | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS714B Software Quality Assurance | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS714C Embedded Systeme | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
 🚀 How to Use This Repository
 
 Pick a module from the index above and watch the lectures in session order.
