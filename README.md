@@ -2,10 +2,12 @@
 
 ### promotional website for **7th Semester CS and IS and Design Branch 
 ### Previous Year Solved Questions 
-| BCG701 Robotic Process Automation Design and Development(UiPath) | Syllabus [Download link]([])| |
+| BCG701 Robotic Process Automation Design and Development(UiPath) | Syllabus [Download link]([])| 
 | --- | --- | --- |
 | Dec25-Jan26 Question Paper | [Download link](]())|  
 Dec25-Jan26 Answer|[Download link](]()) |
+
+### All Modules Notes 
 | --- | --- | --- |
 | M1| BCG701 Robotic Process Automation Design and Development(UiPath)| Question Paper Dec25-Jan26 [Download link]([]) 
 Solution of Question Paper Dec25-Jan26|[Download link](]()) |
