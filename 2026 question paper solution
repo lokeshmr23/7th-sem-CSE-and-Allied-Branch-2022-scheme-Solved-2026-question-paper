@@ -2,113 +2,164 @@
 
 ### promotional website for **7th Semester CS and IS and Design Branch 
 ### Previous Year Solved Questions 
-| BCG701 Robotic Process Automation Design and Development(UiPath) | Dec25-Jan26,Jun-July26 | Qp and Answer |
-| --- | --- | --- |
-| M1| BCG701 Robotic Process Automation Design and Development(UiPath)| Syllabus [Download link]([]) 
-Jun-July26|[Download link](]()) |
-| --- | --- | --- |
-| M1| BCG701 Robotic Process Automation Design and Development(UiPath)| Question Paper Dec25-Jan26 [Download link]([]) 
-Solution of Question Paper Dec25-Jan26|[Download link](]()) |
+| BCG701 Robotic Process Automation Design and Development(UiPath) | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### All Modules Notes 
-|1BCS305 Data Structures and Applications | Topic | Notes |
-| --- | --- | --- |
-| M1| Introduction, Arrays, Structures and Sparse Matrices| [Download link]([)) |
-| M2| Stacks and Queues| \[Download link\]([)) |
-| M3| Circular Queues and Linked Lists| \[Download link\]() |
-| M4| Trees| \[Download link\]([]()) |
-| M5|Graphs, Hashing and Priority Queues| \[Download link\]([]()) |
+| BCS701 Internet of things | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### All Module classroom presentation
-|1BCS305 Data Structures and Applications | Topic | Classroom Presenatation |
-| --- | --- | --- |
-| M1| Introduction, Arrays, Structures and Sparse Matrices| [Download link]([)) |
-| M2| Stacks and Queues| \[Download link\]([)) |
-| M3| Circular Queues and Linked Lists| \[Download link\]() |
-| M4| Trees| \[Download link\]([]()) |
-| M5|Graphs, Hashing and Priority Queues| \[Download link\]([]()) |
+| BCS702 Parallel Computing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### All Module Videos
-### Module 1: Introduction, Arrays, Structures and Sparse Matrices  (08 hours | CO1)
-| Video Lecture | Topic | Video |
-| --- | --- | --- |
-| M1-L1 | Introduction to data structures; classification| \[Watch on YouTube\]([]()) |
-| M1-L2 | Pointers and dynamic memory allocation| \[Watch on YouTube\]([]()) |
-| M1-L3 | Arrays and dynamically allocated arrays | \[Watch on YouTube\]([]()). |
-| M1-L4 | Structures and unions | \[Watch on YouTube\]([](https://youtu.be/gEZyfIrpFH8)). |
-| M1-L5 | Polynomials: representation | \[Watch on YouTube\]([](https://youtu.be/mOrGzbuBpc8)). |
-| M1-L6 | Polynomials: operations| \[Watch on YouTube\]([https://youtu.be/ci-K7ykc5Zs]). |
-| M1-L7 | Sparse matrices: representation| \[Watch on YouTube\]([https://youtu.be/nPrKR4R-swk]). |
-| M1-L8 | Transposing a sparse matrix; consolidation| \[Watch on YouTube\]([https://youtu.be/WWUtscdEwTE]). |
+| BCS703 Cryptography and Network Security | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### Module 2: Stacks and Queues   (08 hours | CO2)
-| Video Lecture | Topic | Video |
-| --- | --- | --- |
-| M2-L1 | Stacks | \[Watch on YouTube\]([https://youtu.be/hrOlROaBC6U] |
-| M2-L2 | Array representation of stacks.| \[Watch on YouTube\]([https://youtu.be/a-XTzVRx0Tk] |
-| M2-L3 | Stack applications | \[Watch on YouTube\]([https://youtu.be/AlE6sMkTN9s])). |
-| M2-L4 | Infix to postfix conversion | \[Watch on YouTube\]([https://youtu.be/RFXlKbzh0_A])). |
-| M2-L5 | Evaluation of postfix expression | \[Watch on YouTube\]([https://youtu.be/wqnfl_eXR_4])). |
-| M2-L6 | Queues| \[Watch on YouTube\]([]). |
-| M2-L7 | Queue operations | \[Watch on YouTube\]([)). |
-| M2-L8 | Consolidation and IA-1 preparation | \[Watch on YouTube\]([)). |
+| BCS714A Deep Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### Module 3: Circular Queues and Linked Lists   (08 hours | CO3)
-| Video Lecture | Topic | Video |
-| --- | --- | --- |
-| M3-L1 | IoT platforms design methodology | \[Watch on YouTube\]([https://youtu.be/xG7G2pkBH1w](https://youtu.be/xG7G2pkBH1w)) |
-| M3-L2 | Design methodology (continued)| \[Watch on YouTube\]([https://youtu.be/xG7G2pkBH1w](https://youtu.be/xG7G2pkBH1w)) |
-| M3-L3 | Case study IoT system for weather monitoring.| \[Watch on YouTube\]([https://youtu.be/ZqetBQXKEEk](https://youtu.be/ZqetBQXKEEk)). |
-| M3-L4 | Python for IoT | \[Watch on YouTube\]([https://youtu.be/hUiV8Drmfx4](https://youtu.be/hUiV8Drmfx4)). |
-| M3-L5 | Python: control flow and functions | \[Watch on YouTube\]([https://youtu.be/hUiV8Drmfx4](https://youtu.be/hUiV8Drmfx4)). |
-| M3-L6 | Python: modules, packages and file handling| \[Watch on YouTube\]([https://youtu.be/ekBe02vO41Y](https://youtu.be/ekBe02vO41Y)). |
-| M3-L7 | Python: date/time operations| \[Watch on YouTube\]([https://youtu.be/c8KmlllP9AE](https://youtu.be/c8KmlllP9AE)). |
-| M3-L8 | Module 3 revision: Python programs for IoT; class test. | \[Watch on YouTube\]([https://youtu.be/GWd4TSkDQZ8](https://youtu.be/GWd4TSkDQZ8)). |
+| BCS714B Natural Langauge Processing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### Module 4: Trees  (08 hours | CO2 and CO3)
-| Video Lecture | Topic | Video |
-| --- | --- | --- |
-| M4-L1 | What is an IoT device | \[Watch on YouTube\]([https://youtu.be/7v3VHTSiFJY](https://youtu.be/7v3VHTSiFJY)) |
-| M4-L2 | Linux on Raspberry Pi| \[Watch on YouTube\]([https://youtu.be/\_t5-WB2UIvA](https://youtu.be/_t5-WB2UIvA)) |
-| M4-L3 | Raspberry Pi interfaces (continued) | \[Watch on YouTube\]([https://youtu.be/ywGKTDwxT7A](https://youtu.be/ywGKTDwxT7A)). |
-| M4-L4 | Programming Raspberry Pi with Python:controlling | \[Watch on YouTube\]([https://youtu.be/ViWrW7qEUGY](https://youtu.be/ViWrW7qEUGY)). |
-| M4-L5 | Programming Raspberry Pi with Python: interfacing  | \[Watch on YouTube\]([https://youtu.be/AMJ-yp4bOsQ](https://youtu.be/AMJ-yp4bOsQ)). |
-| M4-L6 | Case study: home automation| \[Watch on YouTube\]([https://youtu.be/tkJMTDtI958?si=7ayzKhF3zsdF64Sk](https://youtu.be/tkJMTDtI958?si=7ayzKhF3zsdF64Sk)). |
-| M4-L7 | Case study: smart cities | \[Watch on YouTube\]([https://youtu.be/f819iE8tvN0](https://youtu.be/f819iE8tvN0)). |
-| M4-L8 | Case study: agriculture | \[Watch on YouTube\]([https://youtu.be/HNt24gtDO4Y?si=V3V1iS16VkMDcpSc](https://youtu.be/HNt24gtDO4Y?si=V3V1iS16VkMDcpSc)). |
+| BCS714D Big Data Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### Module 5: Graphs, Hashing and Priority Queues     (08 hours | CO5)
-| Video Lecture | Topic | Video |
-| --- | --- | --- |
-| M5-L1 | Data analytics for IoT | \[Watch on YouTube\]([https://youtu.be/\_iOtligzzkU](https://youtu.be/_iOtligzzkU)) |
-| M5-L2 | Apache Hadoop| \[Watch on YouTube\]([https://youtu.be/5xbHETP2gMI](https://youtu.be/5xbHETP2gMI)) |
-| M5-L3 | Using Hadoop MapReduce for batch data analytics | \[Watch on YouTube\]([https://youtu.be/GLERjt1oU3Y](https://youtu.be/GLERjt1oU3Y)). |
-| M5-L4 | MapReduce worked example on sensor/weather data | \[Watch on YouTube\]([https://youtu.be/UQt1TSo1s\_g](https://youtu.be/UQt1TSo1s_g)). |
-| M5-L5 | Apache Oozie  | \[Watch on YouTube\]([https://youtu.be/Fgi1XNGPYp4](https://youtu.be/Fgi1XNGPYp4)). |
-| M5-L6 | Apache Spark| \[Watch on YouTube\]([https://youtu.be/fogRHtAfQMo](https://youtu.be/fogRHtAfQMo)). |
-| M5-L7 | Apache Storm | \[Watch on YouTube\]([https://youtu.be/MO-56ARx3f0](https://youtu.be/MO-56ARx3f0)). |
-| M5-L8 | Using Apache Storm for real-time data analysis | \[Watch on YouTube\]([https://youtu.be/M5VkaV9cfBI](https://youtu.be/M5VkaV9cfBI)). |
+| BCS755A Introduction to DBMS | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
-### Practical Component - Experiment-wise CO Mapping     (12 hours | All CO)
-| Lecture | Topic | Laboratory Manual  |
-| --- | --- | --- |
-| L| Data Structures and Applications Practical Component - Experiment-wise CO Mapping| \[Download link\]() |
-| Lecture | Topic | Video |
-| --- | --- | --- |
-| E1 | Blink 5 LEDs back and forth | \[Watch on YouTube\]([https://youtu.be/0Ot5VvkmoZg](https://youtu.be/0Ot5VvkmoZg)) |
-| E2 | Interface a relay with Arduino board.| \[Watch on YouTube\]([https://youtu.be/a7aeuwydNfU](https://youtu.be/a7aeuwydNfU)) |
-| E3 | Deploy an intrusion detection system using ultrasonic and sound sensors. | \[Watch on YouTube\]([https://youtu.be/eTmBRBoZbUc](https://youtu.be/eTmBRBoZbUc)). |
-| E4 | Control a DC motor with Arduino board. | \[Watch on YouTube\]([https://youtu.be/GdV6ge1zVk0](https://youtu.be/GdV6ge1zVk0)). |
-| E5 | Deploy a smart street light system using LDR sensor. | \[Watch on YouTube\]([https://youtu.be/AyZZt-dlJuY](https://youtu.be/AyZZt-dlJuY)). |
-| E6 | Classify dry and wet waste with the moisture sensor (DHT22).| \[Watch on YouTube\]([https://youtu.be/k\_qOGCSNya8](https://youtu.be/k_qOGCSNya8)). |
-| E7 | Read the pH value of various substances such as milk, lime and water. | \[Watch on YouTube\]([https://youtu.be/j3MrrR-3oUI](https://youtu.be/j3MrrR-3oUI)). |
-| E8 | Detect gas leakage in the surrounding environment.| \[Watch on YouTube\]([https://youtu.be/R0wCpQlyg9Q](https://youtu.be/R0wCpQlyg9Q)). |
-| E9 | Demonstrate weather station readings using Arduino.| \[Watch on YouTube\]([https://youtu.be/zMC8TAYFpNU](https://youtu.be/zMC8TAYFpNU)). |
-| E10 |Set up a UART protocol and pass a string through the protocol.| \[Watch on YouTube\]([https://youtu.be/kubKmRc34gE](https://youtu.be/kubKmRc34gE)). |
-| E11 |Water level depth detection system using ultrasonic sensor.| \[Watch on YouTube\]([https://youtu.be/7s8dfufTmOw](https://youtu.be/7s8dfufTmOw)). |
-| E12 |Simulate interfacing with the keypad module to record keystrokes. | \[Watch on YouTube\]([https://youtu.be/g0muVoiClGc](https://youtu.be/g0muVoiClGc)). |
+| BCS755B Introduction to Algorithms | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
 
- More modules and lectures will be added as they are published. ⭐ Star this repo to stay updated! COURSE OUTCOMES  Data Structures and Applications Semester III | Course Code: 1BCS305 | Credits: 04
+| BCS755C software Engineering | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCS755D Sensors and Actuators | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS701 Big Data Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS703 Information and Network Security | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS714B Software Quality Assurance | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BIS714C Embedded Systeme | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+### promotional website for **7th Semester AI and ML and DS Branch 
+### Previous Year Solved Questions 
+| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD703 Data Security and Privacy | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714B Business Analytics | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714C DATA ENGINEERING AND MLOps | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714D Social Network Analysis | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAI701 Deep Learning and Reinforcement Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAI702 Machine Learning II | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCA701 Deep Learning | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BDS701 PARALLEL PROGRAMMING | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BAD714A SCALABLE DATA SYSTEMS | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
+| BCA702 Natural Langague Processing | Syllabus [Download link]([])| 
+| --- | --- |
+| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+Dec 25-Jan 26 Answer|[Download link](]()) |
+Dec 25-Jan 26 Video|[Download link](]()) |
+
 
 🚀 How to Use This Repository
 
