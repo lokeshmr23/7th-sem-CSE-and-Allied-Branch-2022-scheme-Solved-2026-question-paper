@@ -121,10 +121,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BCS755A Introduction to DBMS | Syllabus [Download link]()| 
+| BCS755A Introduction to DBMS | Syllabus [Download link](https://drive.google.com/file/d/1WZl_G_uPCfptu0vu9y3Ykntf50z-I0Mi/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1S4CVFT28GXlocnZyzjYcuXrb4j8CwIfq/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link]() |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
@@ -132,7 +132,7 @@ June 26-July 26 Video Answer 5,6 |[Download link]() |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1FFdo2Hd-Lk2laHKnfbi_-qN0eQdoKikg/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -140,10 +140,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BCS755B Introduction to Algorithms | Syllabus [Download link]()|
+| BCS755B Introduction to Algorithms | Syllabus [Download link](https://drive.google.com/file/d/1opSWW3y3FUOJTpTptxVMe12y7qrBHsFF/view?usp=drive_link)|
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1uhlxh7CAT0lNeb6brhSmy5S8qf7h9ie_/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link]() |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
@@ -151,7 +151,7 @@ June 26-July 26 Video Answer 5,6 |[Download link]() |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1S223tnVE5HJxApUq_iCWJISSDosW820K/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -159,18 +159,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BCS755C software Engineering | Syllabus [Download link]()| 
+| BCS755C software Engineering | Syllabus [Download link](https://drive.google.com/file/d/1qxE83vS4WoySQUdUeYdH7XMblInxUz0l/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1pcXreEa71FUZw3kbabo3FZC7pmZREHIX/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -178,10 +170,21 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BCS755D Sensors and Actuators | Syllabus [Download link]()| 
+| BCS755D Sensors and Actuators | Syllabus [Download link](https://drive.google.com/file/d/1LGJiKRi7RdfJdGbzPSIsHsF2sfHWavDS/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1t-ebSUoO4G-h8pl2kghYAwVDSwCqXQkY/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1w1oK5dBrJ7df1SJnNvx1ioxb0mHYJ1-l/view?usp=drive_link) |
+Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
+Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
+Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
+Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
+Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
+| BIS701 Big Data Analytics | Syllabus [Download link](https://drive.google.com/file/d/1q5iRyNMm55yk3IoQW_V7-wT-xFbjYErb/view?usp=drive_link)| 
+| --- | --- |
+| Question Paper and Answer | 1 |
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/14QP4uI0nQPWD7wcxJ5ZVXaZjErMhVV_f/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link]() |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
@@ -189,7 +192,7 @@ June 26-July 26 Video Answer 5,6 |[Download link]() |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1k8r04LbMRSnDz_I8J1IoRUqPosHfYXHm/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -197,10 +200,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BIS701 Big Data Analytics | Syllabus [Download link]()| 
+| BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1mf3C_HhVIVK7byFphSpmvPv26M2-o2b3/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link]() |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
@@ -208,7 +211,7 @@ June 26-July 26 Video Answer 5,6 |[Download link]() |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1XiECA-W7783AP3hSsGRP4MAyKchY2bTl/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -216,18 +219,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BIS703 Information and Network Security | Syllabus [Download link]()| 
+| BIS714B Software Quality Assurance | Syllabus [Download link](https://drive.google.com/file/d/1TbPJUF9J1DkR1i6E2ij5GRZ2i5bpiXj2/view?usp=drive_link)|
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1t5cRZ1eokKzFT85bpZnb7xJMBIUUOB1Y/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -235,37 +230,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BIS714B Software Quality Assurance | Syllabus [Download link]()|
+| BIS714C Embedded Systeme | Syllabus [Download link](https://drive.google.com/file/d/1WRyZKq_kCdUuBc8cXasSYO41qYqLuuNo/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
-
-| BIS714C Embedded Systeme | Syllabus [Download link]()| 
-| --- | --- |
-| Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1cR1kvb8oaai6x2pjPkgbt6wLIEqQei7Q/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -275,18 +243,10 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
 ### promotional website for **7th Semester AI and ML and DS Branch 
 ### Previous Year Solved Questions 
-| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link]()| 
+| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link](https://drive.google.com/file/d/11pqNDMNOz4jCq4W5uMZ9w3LfATYEdzd6/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1WoAdMBiZuPfRNfcF3EdU1yGj_Rl98yQt/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -294,18 +254,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAD703 Data Security and Privacy | Syllabus [Download link]()| 
+| BAD703 Data Security and Privacy | Syllabus [Download link](https://drive.google.com/file/d/1jeoRjzb4dh8_baog27Pzs0yYSTz15cR8/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1c2LkjPCXP64z-Ch7e1palMvTm7AEJgMO/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -313,18 +265,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAD714B Business Analytics | Syllabus [Download link]()| 
+| BAD714B Business Analytics | Syllabus [Download link](https://drive.google.com/file/d/1xwlPvljx1e1rn6ftU0-v0i93sNVnRWPF/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1iYAkYwbe_kpbLRkZQLznLHqaV3OumBWO/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -332,18 +276,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAD714C DATA ENGINEERING AND MLOps | Syllabus [Download link]()| 
+| BAD714C DATA ENGINEERING AND MLOps | Syllabus [Download link](https://drive.google.com/file/d/1PWeiO8po-kXpO-HuzDQ-W6kuGrsbR_rW/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1ApeSX9zvnh0gSWD6dkuaP9q3BQs-7O9w/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -351,18 +287,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAD714D Social Network Analysis | Syllabus [Download link]()| 
+| BAD714D Social Network Analysis | Syllabus [Download link](https://drive.google.com/file/d/1gzH8Gu_eUiS0TquqUbraZoxrBnQOkG6k/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1Z8kjuqxV3oNyng-WKwEgaNBWqp12mL_5/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -370,18 +298,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAI701 Deep Learning and Reinforcement Learning | Syllabus [Download link]()| 
+| BAI701 Deep Learning and Reinforcement Learning | Syllabus [Download link](https://drive.google.com/file/d/1-WAFgO9y2AKsX-IR68Lucv2AGlq_PYT4/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/16UfzTKvgRCiWmBpwErOIFIEgNOMdB6Yw/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -389,18 +309,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAI702 Machine Learning II | Syllabus [Download link]()| 
+| BAI702 Machine Learning II | Syllabus [Download link](https://drive.google.com/file/d/1b5TxkGXwIbi1Wnjg3DED1ptfnIXG_fAs/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/16BZaJ7OCUkRm7YitxvOj-00fJZyAL5XC/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -408,18 +320,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BCA701 Deep Learning | Syllabus [Download link]()| 
+| BCA701 Deep Learning | Syllabus [Download link](https://drive.google.com/file/d/11wz_663TC7oR46O2FzIspmm0i_AqNt3X/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1H56LhkSutTZUhJYjHetjz879cW-5mvZ2/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -427,18 +331,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BDS701 PARALLEL PROGRAMMING | Syllabus [Download link]()| 
+| BDS701 PARALLEL PROGRAMMING | Syllabus [Download link](https://drive.google.com/file/d/1mtl8KlBV5M2ndoDjzKjVDmBaHMWBaXEA/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1cMazrMJ0Cqr1BUwwjP8oPWTIhs34jFXG/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
@@ -446,43 +342,29 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BAD714A SCALABLE DATA SYSTEMS | Syllabus [Download link]()| 
+| BAD714A SCALABLE DATA SYSTEMS | Syllabus [Download link](https://drive.google.com/file/d/1-mg4KZ6JVutC5QNK6OVwHq7QX37sQ2ND/view?usp=drive_link)| 
 | --- | --- |
-| Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+| Model Question Paper and Answer | 1 |
+| Model Question Paper | [Download link]()|  
+Model 26 Answer|[Download link]() |
+Model Video Question Answer 1,2 |[Download link]() |
+Model Video Answer 3,4 |[Download link]() |
+Model Video Answer 5,6 |[Download link]() |
+Model Video Answer 7,8 |[Download link]() |
+Model Video Answer 9,10 |[Download link]() |
 
-| BCA702 Natural Langague Processing | Syllabus [Download link]()| 
+
+| BCA702 Natural Langague Processing | Syllabus [Download link](https://drive.google.com/file/d/1u0678BexaJvR-nNgS1bGwsJtMAUEFWRY/view?usp=drive_link)| 
 | --- | --- |
-| Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link]()|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+| Model Paper and Answer | 1 |
+| Model Question Paper | [Download link]()|  
+Model Answer|[Download link]() |
+Model Video Question Answer 1,2 |[Download link]() |
+Model Video Answer 3,4 |[Download link]() |
+Model Video Answer 5,6 |[Download link]() |
+Model Video Answer 7,8 |[Download link]() |
+Model Video Answer 9,10 |[Download link]() |
+
 
 
 🚀 How to Use This Repository
