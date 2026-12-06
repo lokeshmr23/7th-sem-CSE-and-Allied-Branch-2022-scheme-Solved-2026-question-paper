@@ -32,7 +32,7 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link](]()) |
 
-| BCS702 Parallel Computing | Syllabus [Download link]([https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link])| 
+| BCS702 Parallel Computing | Syllabus [Download link](https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link)| 
 | --- | --- |
 | Text Book | [Download link](https://drive.google.com/file/d/1cqLhjc6HAWM_MwHCgBWPrHTvzPBDx0iB/view?usp=drive_link)|
 | Question Paper and Answer | 1 |
@@ -52,7 +52,7 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link](]()) |
 
-| BCS703 Cryptography and Network Security | Syllabus [Download link]([https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link])|
+| BCS703 Cryptography and Network Security | Syllabus [Download link](https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link)|
 | --- | --- |
 | Question Paper and Answer | 1 |
 | Dec 25-Jan 26 Question Paper | [Download link]()|  
