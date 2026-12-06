@@ -32,10 +32,11 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link](]()) |
 
-| BCS702 Parallel Computing | Syllabus [Download link]([])| 
+| BCS702 Parallel Computing | Syllabus [Download link]([https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link])| 
 | --- | --- |
+| Text Book | [Download link](https://drive.google.com/file/d/1cqLhjc6HAWM_MwHCgBWPrHTvzPBDx0iB/view?usp=drive_link)|
 | Question Paper and Answer | 1 |
-| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1z_1aOg-KQUb9dprRKwgNng-Dp-RnL6Tv/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](]()) |
 June 26-July 26 Video Question Answer 1,2 |[Download link](]()) |
 June 26-July 26 Video Answer 3,4 |[Download link](]()) |
@@ -43,7 +44,7 @@ June 26-July 26 Video Answer 5,6 |[Download link](]()) |
 June 26-July 26 Video Answer 7,8 |[Download link](]()) |
 June 26-July 26 Video Answer 9,10 |[Download link](]()) |
 | Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1S7fcgJGnPddlXX3r2iWCzCtNLJHxx2gh/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](]()) |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link](]()) |
@@ -51,10 +52,10 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link](]()) |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link](]()) |
 
-| BCS703 Cryptography and Network Security | Syllabus [Download link]([])|
+| BCS703 Cryptography and Network Security | Syllabus [Download link]([https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link])|
 | --- | --- |
 | Question Paper and Answer | 1 |
-| Dec 25-Jan 26 Question Paper | [Download link](]())|  
+| Dec 25-Jan 26 Question Paper | [Download link]()|  
 Dec 25-Jan 26 Answer|[Download link](]()) |
 June 26-July 26 Video Question Answer 1,2 |[Download link](]()) |
 June 26-July 26 Video Answer 3,4 |[Download link](]()) |
