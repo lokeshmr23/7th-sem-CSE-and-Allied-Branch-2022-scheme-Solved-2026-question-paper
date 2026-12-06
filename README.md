@@ -39,8 +39,8 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1z_1aOg-KQUb9dprRKwgNng-Dp-RnL6Tv/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1i7BOjZJjNqpCNCo0nDS7t9Mza2rWkKkJ/view?usp=drive_link) |
 June 26-July 26 Video Question Answer 1,2 |[Download link](https://youtu.be/6mgQ_He021s) |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
+June 26-July 26 Video Answer 3,4 |[Download link](https://youtu.be/3pC0hxUnF-c) |
+June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/Q0dvNHuewgk) |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
