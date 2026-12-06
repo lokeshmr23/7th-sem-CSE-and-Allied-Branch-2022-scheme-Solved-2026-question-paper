@@ -28,9 +28,9 @@ June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/m39ci41Z1lA)
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1C02JeLww9ex5tDGj9EsgZjmBZgjCZ1iH/view?usp=drive_link) |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link](https://youtu.be/xPvAH4Xfhek) |
 Dec 25-Jan 26 Video Answer 3,4 |[Download link](https://youtu.be/IG93J0hP7Tg) |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+Dec 25-Jan 26 Video Answer 5,6 |[Download link](https://youtu.be/JG2iftFxHbA) |
+Dec 25-Jan 26 Video Answer 7,8 |[Download link](https://youtu.be/An9ceoNwKTQ) |
+Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 
 | BCS702 Parallel Computing | Syllabus [Download link](https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link)| 
 | --- | --- |
@@ -38,7 +38,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1z_1aOg-KQUb9dprRKwgNng-Dp-RnL6Tv/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1i7BOjZJjNqpCNCo0nDS7t9Mza2rWkKkJ/view?usp=drive_link) |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
+June 26-July 26 Video Question Answer 1,2 |[Download link](https://youtu.be/6mgQ_He021s) |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
 June 26-July 26 Video Answer 5,6 |[Download link]() |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
