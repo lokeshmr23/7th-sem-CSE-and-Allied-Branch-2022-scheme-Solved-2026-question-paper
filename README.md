@@ -17,7 +17,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 | Text Book | [Download link](https://drive.google.com/file/d/12OzUrHW6kSZAlBn-JzE0YFcss8OQY2se/view?usp=drive_link)|
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1wiR0m5YQbW5mAqsFJYyuTQ-csyPGenNA/view?usp=drive_link)|
-June 26-July 26 Answer|[Download link]() |
+June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1VsavvfTlDGesdjZMcD4bZUtxsDGtBGs2/view?usp=drive_link) |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
 June 26-July 26 Video Answer 5,6 |[Download link]() |
@@ -37,7 +37,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 | Text Book | [Download link](https://drive.google.com/file/d/1cqLhjc6HAWM_MwHCgBWPrHTvzPBDx0iB/view?usp=drive_link)|
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1z_1aOg-KQUb9dprRKwgNng-Dp-RnL6Tv/view?usp=drive_link)|  
-June 26-July 26 Answer|[Download link]() |
+June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1i7BOjZJjNqpCNCo0nDS7t9Mza2rWkKkJ/view?usp=drive_link) |
 June 26-July 26 Video Question Answer 1,2 |[Download link]() |
 June 26-July 26 Video Answer 3,4 |[Download link]() |
 June 26-July 26 Video Answer 5,6 |[Download link]() |
