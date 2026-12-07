@@ -60,7 +60,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1GN25mlosg9UapIU9byHDuX25bw56MTyu/view?usp=drive_link) |
 June 26-July 26 Video Question Answer 1,2 |[Download link](https://youtu.be/qRIv0itSR7A) |
 June 26-July 26 Video Answer 3,4 |[Download link](https://youtu.be/RZy8evQBmAI) |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
+June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/bdzI7uNUYqo) |
 June 26-July 26 Video Answer 7,8 |[Download link]() |
 June 26-July 26 Video Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 2 |
