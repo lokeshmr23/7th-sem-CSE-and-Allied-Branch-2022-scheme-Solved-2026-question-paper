@@ -6,7 +6,7 @@
 | --- | --- |
 | Exam Preparation Notes | [Download link](https://drive.google.com/file/d/1vs9z1rXaGZW_yiPFVCygOrkSTiBrXnpy/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/ukueCTJeC3Y)|
-| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/rcpbXFoHgeI)|
 | Exam Preparation Notes Video Module-3| [Download link]()|
 | Exam Preparation Notes Video Module-4| [Download link]()|
 | Exam Preparation Notes Video Module-5| [Download link]()|
