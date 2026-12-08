@@ -4,6 +4,12 @@
 ### Previous Year Solved Questions 
 | BCG701 Robotic Process Automation Design and Development(UiPath) Syllabus|[Download link](https://drive.google.com/file/d/1EXtE5-2kaPdv4A7BdkUeBnPmEFVC3yFp/view?usp=drive_link)| 
 | --- | --- |
+| Exam Preparation Notes | [Download link](https://drive.google.com/file/d/1vs9z1rXaGZW_yiPFVCygOrkSTiBrXnpy/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/ukueCTJeC3Y)|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1eYFTXsxWOd2zr_Cboak_jigcCp9-IgVP/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1n6uix3cXwAMQ9TirPZ4HszYWLplNnp4B/view?usp=drive_link) |
 Dec 25-Jan 26 Video Question Answer 1,2 |[Download link](https://youtu.be/DMwtlqYIbOs) |
