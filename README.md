@@ -21,6 +21,12 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/BwcHIMrXzEY) |
 | BCS701 Internet of things Syllabus|[Download link](https://drive.google.com/file/d/1VOcVUEUOLYIFQYjjHN5reXeETHen12wd/view?usp=drive_link)| 
 | --- | --- |
 | Text Book | [Download link](https://drive.google.com/file/d/12OzUrHW6kSZAlBn-JzE0YFcss8OQY2se/view?usp=drive_link)|
+| Exam Preparation Notes | [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1wiR0m5YQbW5mAqsFJYyuTQ-csyPGenNA/view?usp=drive_link)|
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1VsavvfTlDGesdjZMcD4bZUtxsDGtBGs2/view?usp=drive_link) |
