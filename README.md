@@ -193,6 +193,9 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
+### promotional website for **7th Semester IS Branch 
+### Previous Year Solved Questions 
+
 | BIS701 Big Data Analytics | Syllabus [Download link](https://drive.google.com/file/d/1q5iRyNMm55yk3IoQW_V7-wT-xFbjYErb/view?usp=drive_link)| 
 | --- | --- |
 | Question Paper and Answer | 1 |
