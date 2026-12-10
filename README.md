@@ -25,8 +25,8 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/BwcHIMrXzEY) |
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/T7UMeM2npxc)|
 | Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/JhPKCtLb4yo)|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/T_3Vhk2SE1s)|
-| Exam Preparation Notes Video Module-4| [Download link]()|
-| Exam Preparation Notes Video Module-5| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/02HwvVikzuk)|
+| Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/VpFVeyA0Yf8)|
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1wiR0m5YQbW5mAqsFJYyuTQ-csyPGenNA/view?usp=drive_link)|
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1VsavvfTlDGesdjZMcD4bZUtxsDGtBGs2/view?usp=drive_link) |
@@ -43,6 +43,20 @@ Dec 25-Jan 26 Video Answer 3,4 |[Download link](https://youtu.be/IG93J0hP7Tg) |
 Dec 25-Jan 26 Video Answer 5,6 |[Download link](https://youtu.be/JG2iftFxHbA) |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link](https://youtu.be/An9ceoNwKTQ) |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
+
+| BIS701 BIG DATA ANALYTICS  Syllabus|[Download link](https://drive.google.com/file/d/1N4QhGFp5wPfwLzXbdUUb0yuTrWWGT_nt/view?usp=drive_link)| 
+| --- | --- |
+| Text Book | [Download link](https://drive.google.com/file/d/12OzUrHW6kSZAlBn-JzE0YFcss8OQY2se/view?usp=drive_link)|
+| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1S0RbiAn44p86KHnjQhF7ANqRrvObRTH7/view?usp=drive_link)|
+| Exam Preparation Module 2 Notes | [Download link]()|
+| Exam Preparation Module 3 Notes | [Download link]()|
+| Exam Preparation Module 4 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
 
 | BCS702 Parallel Computing | Syllabus [Download link](https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link)| 
 | --- | --- |
