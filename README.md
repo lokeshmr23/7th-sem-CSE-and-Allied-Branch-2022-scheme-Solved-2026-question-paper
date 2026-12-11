@@ -67,7 +67,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/14uQdCxkIdZjmdQSbJByIS5W6GvJCAwOo/view?usp=drive_link)|
 | Exam Preparation Module 5 Notes | [Download link]()|
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/Ykzbzpcyw9c)|
-| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/hoTEUR0o8sI)|
 | Exam Preparation Notes Video Module-3| [Download link]()|
 | Exam Preparation Notes Video Module-4| [Download link]()|
 | Exam Preparation Notes Video Module-5| [Download link]()|
