@@ -70,8 +70,8 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | Exam Preparation Notes Video Module-3| [Download link]()|
 | Exam Preparation Notes Video Module-4| [Download link]()|
 | Exam Preparation Notes Video Module-5| [Download link]()|
-| Dec 25-Jan 26 Question Paper | [Download link]()|  
-Dec 25-Jan 26 Answer|[Download link]() |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/16BZaJ7OCUkRm7YitxvOj-00fJZyAL5XC/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1oHZyNWgjyWUDD3rlM5mj8I81SgQZ5Bgm/view?usp=drive_link) |
 
 | BCS702 Parallel Computing | Syllabus [Download link](https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link)| 
 | --- | --- |
