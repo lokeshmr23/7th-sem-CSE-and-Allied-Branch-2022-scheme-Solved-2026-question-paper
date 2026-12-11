@@ -61,7 +61,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | BCS702 Parallel Computing | Syllabus [Download link](https://drive.google.com/file/d/1AI_cKxqg1_RzwAx7yQJJSMsx4FwiRCQ2/view?usp=drive_link)| 
 | --- | --- |
 | Text Book | [Download link](https://drive.google.com/file/d/1cqLhjc6HAWM_MwHCgBWPrHTvzPBDx0iB/view?usp=drive_link)|
-| Exam Preparation Module 1 Notes | [Download link]()|
+| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1d6zmz7Ta9iYogHXd4Buxie5H9i_0pVfC/view?usp=drive_link)|
 | Exam Preparation Module 2 Notes | [Download link]()|
 | Exam Preparation Module 3 Notes | [Download link]()|
 | Exam Preparation Module 4 Notes | [Download link]()|
