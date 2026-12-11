@@ -61,7 +61,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | BAI702 Machine Learning II  Syllabus|[Download link](https://drive.google.com/file/d/1b5TxkGXwIbi1Wnjg3DED1ptfnIXG_fAs/view?usp=drive_link)| 
 | --- | --- |
 | Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1a_w9UPLhsd4NeoJOBrMlVUHM4-GiSN64/view?usp=drive_link)|
-| Exam Preparation Module 2 Notes | [Download link]()|
+| Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1e03jdi-D85K2ZVDuYaYAwvMhVWU-Otf-/view?usp=drive_link)|
 | Exam Preparation Module 3 Notes | [Download link]()|
 | Exam Preparation Module 4 Notes | [Download link]()|
 | Exam Preparation Module 5 Notes | [Download link]()|
