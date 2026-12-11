@@ -65,13 +65,16 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link](https://youtu.be/f6SBDBaVmSc) |
 | Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1b920FwrjgKn2Xu7BL9zVbKXyzCG-6Qfh/view?usp=drive_link)|
 | Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/12Q2oqHoV1Jj2RNnWQBiF4tW9l-GnxZEZ/view?usp=drive_link)|
 | Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/14uQdCxkIdZjmdQSbJByIS5W6GvJCAwOo/view?usp=drive_link)|
-| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link](https://drive.google.com/file/d/1m73fuBAl7rZnH-YNc3fQ3QqbOkXJs3JF/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/Ykzbzpcyw9c)|
 | Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/hoTEUR0o8sI)|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/FIoJ1i_8WpQ)|
 | Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/cD9YBzme0j4)|
-| Exam Preparation Notes Video Module-5| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/BwF4wm8oLFU)|
 | Question Paper and Answer | 1 |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1S7fcgJGnPddlXX3r2iWCzCtNLJHxx2gh/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link]() |
+| Question Paper and Answer | 2 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1z_1aOg-KQUb9dprRKwgNng-Dp-RnL6Tv/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1i7BOjZJjNqpCNCo0nDS7t9Mza2rWkKkJ/view?usp=drive_link) |
 June 26-July 26 Video Question Answer 1,2 |[Download link](https://youtu.be/6mgQ_He021s) |
@@ -79,14 +82,8 @@ June 26-July 26 Video Answer 3,4 |[Download link](https://youtu.be/3pC0hxUnF-c) 
 June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/Q0dvNHuewgk) |
 June 26-July 26 Video Answer 7,8 |[Download link](https://youtu.be/ZxS_gdaEUss) |
 June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ) |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1S7fcgJGnPddlXX3r2iWCzCtNLJHxx2gh/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
+
 
 | BCS703 Cryptography and Network Security | Syllabus [Download link](https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link)|
 | --- | --- |
