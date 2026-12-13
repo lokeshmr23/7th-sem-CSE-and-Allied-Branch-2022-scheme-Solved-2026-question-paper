@@ -98,6 +98,27 @@ June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/Q0dvNHuewgk) 
 June 26-July 26 Video Answer 7,8 |[Download link](https://youtu.be/ZxS_gdaEUss) |
 June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ) |
 
+| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link](https://drive.google.com/file/d/11pqNDMNOz4jCq4W5uMZ9w3LfATYEdzd6/view?usp=drive_link)| 
+| --- | --- |
+| Question Paper and Answer | 1 |
+| Exam Preparation Module 1 Notes | [Download link]()|
+| Exam Preparation Module 2 Notes | [Download link]()|
+| Exam Preparation Module 3 Notes | [Download link]()|
+| Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/1PluFALqIjMZ-3iR_aX0vyjp-JSGnU0Ra/view?usp=drive_link)|
+| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1WoAdMBiZuPfRNfcF3EdU1yGj_Rl98yQt/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link]() |
+Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
+Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
+Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
+Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
+Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 | BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
 | Exam Preparation Module 1 Notes | [Download link]()|
@@ -314,16 +335,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
 ### promotional website for **7th Semester AI and ML and DS Branch 
 ### Previous Year Solved Questions 
-| BAD702 Statistical Machine Learning For Data Science | Syllabus [Download link](https://drive.google.com/file/d/11pqNDMNOz4jCq4W5uMZ9w3LfATYEdzd6/view?usp=drive_link)| 
-| --- | --- |
-| Question Paper and Answer | 1 |
-| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1WoAdMBiZuPfRNfcF3EdU1yGj_Rl98yQt/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BAD703 Data Security and Privacy | Syllabus [Download link](https://drive.google.com/file/d/1jeoRjzb4dh8_baog27Pzs0yYSTz15cR8/view?usp=drive_link)| 
 | --- | --- |
