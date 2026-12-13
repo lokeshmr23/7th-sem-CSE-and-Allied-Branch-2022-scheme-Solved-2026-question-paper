@@ -105,7 +105,7 @@ June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ)
 | Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1l7eU9U_cBepR7PmZ7vRx1xLor1Dbt1hn/view?usp=drive_link)|
 | Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/1uXARMsvCFU3_o3DYTCA4hbKQYaElPc3B/view?usp=drive_link)|
 | Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/1PluFALqIjMZ-3iR_aX0vyjp-JSGnU0Ra/view?usp=drive_link)|
-| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link](https://drive.google.com/file/d/1Yi-NbsIDXiYNKTDI0jasZVxZtytLW40H/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/Kl54QbG25yA)|
 | Exam Preparation Notes Video Module-2| [Download link]()|
 | Exam Preparation Notes Video Module-3| [Download link]()|
@@ -113,11 +113,7 @@ June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ)
 | Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/Cg5AzO7rrcc)|
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1WoAdMBiZuPfRNfcF3EdU1yGj_Rl98yQt/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
