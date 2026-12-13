@@ -111,7 +111,7 @@ June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ)
 | Exam Preparation Notes Video Module-3| [Download link]()|
 | Exam Preparation Notes Video Module-4 Part A| [Download link](https://youtu.be/1IiwJlocEs0)|
 | Exam Preparation Notes Video Module-4 Part B| [Download link](https://youtu.be/z4okliMFUl4)|
-| Exam Preparation Notes Video Module-4 Part C| [Download link]()|
+| Exam Preparation Notes Video Module-4 Part C| [Download link](https://youtu.be/Eua4PNep60s)|
 | Exam Preparation Notes Video Module-4 Part D| [Download link]()|
 | Exam Preparation Notes Video Module-4 Part E| [Download link]()|
 | Exam Preparation Notes Video Module-4 Part F| [Download link]()|
