@@ -98,11 +98,48 @@ June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/Q0dvNHuewgk) 
 June 26-July 26 Video Answer 7,8 |[Download link](https://youtu.be/ZxS_gdaEUss) |
 June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ) |
 
-
+| BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
+| --- | --- |
+| Exam Preparation Module 1 Notes | [Download link]()|
+| Exam Preparation Module 2 Notes | [Download link]()|
+| Exam Preparation Module 3 Notes | [Download link]()|
+| Exam Preparation Module 4 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
+| Question Paper and Answer | 1 |
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1mf3C_HhVIVK7byFphSpmvPv26M2-o2b3/view?usp=drive_link)|  
+June 26-July 26 Answer|[Download link]() |
+June 26-July 26 Video Question Answer 1,2 |[Download link]() |
+June 26-July 26 Video Answer 3,4 |[Download link]() |
+June 26-July 26 Video Answer 5,6 |[Download link]() |
+June 26-July 26 Video Answer 7,8 |[Download link]() |
+June 26-July 26 Video Answer 9,10 |[Download link]() |
+| Question Paper and Answer | 2 |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1XiECA-W7783AP3hSsGRP4MAyKchY2bTl/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link]() |
+Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
+Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
+Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
+Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
+Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
 | BCS703 Cryptography and Network Security | Syllabus [Download link](https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link)|
 | --- | --- |
 | Text Book | [Download link](https://drive.google.com/file/d/1SC84OdSIwxtV4mPjQCUUU43cWjD2ccGG/view?usp=drive_link)|
+| Exam Preparation Module 1 Notes | [Download link]()|
+| Exam Preparation Module 2 Notes | [Download link]()|
+| Exam Preparation Module 3 Notes | [Download link]()|
+| Exam Preparation Module 4 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/16oYEUgb6wCjaPMMnQfbFRmmYZJNptr0n/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1GN25mlosg9UapIU9byHDuX25bw56MTyu/view?usp=drive_link) |
@@ -251,24 +288,7 @@ Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
 Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
 Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 
-| BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
-| --- | --- |
-| Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/1mf3C_HhVIVK7byFphSpmvPv26M2-o2b3/view?usp=drive_link)|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1XiECA-W7783AP3hSsGRP4MAyKchY2bTl/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BIS714B Software Quality Assurance | Syllabus [Download link](https://drive.google.com/file/d/1TbPJUF9J1DkR1i6E2ij5GRZ2i5bpiXj2/view?usp=drive_link)|
 | --- | --- |
