@@ -122,10 +122,20 @@ Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1Q6HkSgfl-n
 | Question Paper and Answer | 1 |
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1c2LkjPCXP64z-Ch7e1palMvTm7AEJgMO/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link]() |
+| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1zXoelDQtkqJjMXUCuoEJEs_HEKjhs72t/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-1| [Download link]()|
 Dec 25-Jan 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1jWYNElxBqfkwH--akkGvXBtKbOkIsZ_r/view?usp=drive_link) |
+| Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1JXiwEG5oeTK5BUHkNaPlm0dGWaYBK6j_/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-2| [Download link]()|
 Dec 25-Jan 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1SKE_IcpWA0_qp-OhKeKUtDCPWvUnOz1Y/view?usp=drive_link) |
-Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/12SwXwsnz3bT8pQ6NVH9gjGr8O1aTpRBI/view?usp=drive_link) |
+| Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/12SwXwsnz3bT8pQ6NVH9gjGr8O1aTpRBI/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/1DrKk9muvJDV3uUhyakNxO-SjFWJkKZzq/view?usp=drive_link) |
+| Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/16a0AlfnGBUp7ju6AghmxuYCkitOVSxe6/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-4| [Download link]()|
 Dec 25-Jan 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1G4piyY1iuch6GI-x0BGNNZA0L0pwuY7r/view?usp=drive_link) |
+| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
 Dec 25-Jan 26 Answer 9,10 |[Download link]() |
 
 
