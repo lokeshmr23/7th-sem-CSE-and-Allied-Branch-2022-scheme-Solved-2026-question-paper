@@ -117,6 +117,17 @@ June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/nmokL-H2vxQ)
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1WoAdMBiZuPfRNfcF3EdU1yGj_Rl98yQt/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1Q6HkSgfl-n63MtRoPeZWTKJxbmfjNX_q/view?usp=drive_link) |
 
+| BAD703 Data Security and Privacy | Syllabus [Download link](https://drive.google.com/file/d/1jeoRjzb4dh8_baog27Pzs0yYSTz15cR8/view?usp=drive_link)| 
+| --- | --- |
+| Question Paper and Answer | 1 |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1c2LkjPCXP64z-Ch7e1palMvTm7AEJgMO/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link]() |
+Dec 25-Jan 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1jWYNElxBqfkwH--akkGvXBtKbOkIsZ_r/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1SKE_IcpWA0_qp-OhKeKUtDCPWvUnOz1Y/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/12SwXwsnz3bT8pQ6NVH9gjGr8O1aTpRBI/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1G4piyY1iuch6GI-x0BGNNZA0L0pwuY7r/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 9,10 |[Download link]() |
+
 
 | BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
@@ -336,16 +347,7 @@ Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
 ### Previous Year Solved Questions 
 
 
-| BAD703 Data Security and Privacy | Syllabus [Download link](https://drive.google.com/file/d/1jeoRjzb4dh8_baog27Pzs0yYSTz15cR8/view?usp=drive_link)| 
-| --- | --- |
-| Question Paper and Answer | 1 |
-| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1c2LkjPCXP64z-Ch7e1palMvTm7AEJgMO/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BAD714B Business Analytics | Syllabus [Download link](https://drive.google.com/file/d/1xwlPvljx1e1rn6ftU0-v0i93sNVnRWPF/view?usp=drive_link)| 
 | --- | --- |
