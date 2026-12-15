@@ -119,52 +119,53 @@ Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1Q6HkSgfl-n
 
 | BAD703 Data Security and Privacy | Syllabus [Download link](https://drive.google.com/file/d/1jeoRjzb4dh8_baog27Pzs0yYSTz15cR8/view?usp=drive_link)| 
 | --- | --- |
+| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1zXoelDQtkqJjMXUCuoEJEs_HEKjhs72t/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/lbUD_9bAS7k)|
+| Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1JXiwEG5oeTK5BUHkNaPlm0dGWaYBK6j_/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/By7GryApWsc)|
+| Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/12SwXwsnz3bT8pQ6NVH9gjGr8O1aTpRBI/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/k5NeILDOcP8)|
+| Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/16a0AlfnGBUp7ju6AghmxuYCkitOVSxe6/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/ekjY2iuifeE)|
+| Exam Preparation Module 5 Notes | [Download link](https://drive.google.com/file/d/1ENfqkGH_TjhDeBhrbuXzRivWDhKKAaiU/view?usp=drive_link)|
+| Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/tWX5CFSfdWA)|
 | Question Paper and Answer | 1 |
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1c2LkjPCXP64z-Ch7e1palMvTm7AEJgMO/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1JXiwEG5oeTK5BUHkNaPlm0dGWaYBK6j_/view?usp=drive_link) |
-| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1zXoelDQtkqJjMXUCuoEJEs_HEKjhs72t/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/lbUD_9bAS7k)|
 Dec 25-Jan 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1jWYNElxBqfkwH--akkGvXBtKbOkIsZ_r/view?usp=drive_link) |
-| Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1JXiwEG5oeTK5BUHkNaPlm0dGWaYBK6j_/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/By7GryApWsc)|
 Dec 25-Jan 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1SKE_IcpWA0_qp-OhKeKUtDCPWvUnOz1Y/view?usp=drive_link) |
-| Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/12SwXwsnz3bT8pQ6NVH9gjGr8O1aTpRBI/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/k5NeILDOcP8)|
 Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/1DrKk9muvJDV3uUhyakNxO-SjFWJkKZzq/view?usp=drive_link) |
-| Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/16a0AlfnGBUp7ju6AghmxuYCkitOVSxe6/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/ekjY2iuifeE)|
 Dec 25-Jan 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1G4piyY1iuch6GI-x0BGNNZA0L0pwuY7r/view?usp=drive_link) |
-| Exam Preparation Module 5 Notes | [Download link](https://drive.google.com/file/d/1ENfqkGH_TjhDeBhrbuXzRivWDhKKAaiU/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/tWX5CFSfdWA)|
 Dec 25-Jan 26 Answer 9,10 |[Download link](https://drive.google.com/file/d/1fjnJBbtarE5GmJwI4JiGQTPO6u8b2zmJ/view?usp=drive_link) |
 
 
 | BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
-| Question Paper and Answer | 1 |
-| Dec 25-Jan 26 Question Paper | [Download link]()| 
-| June 26-July 26 Question Paper| [Download link]()| 
-Dec 25-Jan 26 Answer|[Download link]() |
 | Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1zieMzcBjsHfJ4crNLjfZEtRQCxmMgGY_/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-1| [Download link]()|
-Dec 25-Jan 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1Qs_Cd-TfoYTQYpvjVYVFeMQ5pe1I4oZW/view?usp=drive_link) |
-June 26-July 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1a8Gcuax2OeDz8wWzfYSk-SKY6VnQKCt4/view?usp=drive_link) |
 | Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1LISMuAf2rAHa8EzY5N9hZ4EXA9vYsS3K/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-2| [Download link]()|
-Dec 25-Jan 26 Answer 3,4 |[Download link]() |https://drive.google.com/file/d/1QYvNlgxeCNa30hBE88bmEzXLfz_a2veX/view?usp=drive_link
-June 26-July 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1xgidB9cqfh29lPe7uVJ5RtadNqq010Xa/view?usp=drive_link) |
 | Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/1yFa57efhA9BprHinXbeJNl-waAO2407_/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-3| [Download link]()|
-Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/1QYvNlgxeCNa30hBE88bmEzXLfz_a2veX/view?usp=drive_link) |
-June 26-July 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/14C_UzSIIzf-72YFI00FKKDvRbUiR4YyE/view?usp=drive_link) |
 | Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/19tWj7hpyUWy_je3kWpwvL2yZktDhv1eA/view?usp=drive_link)|
 | Exam Preparation Notes Video Module-4| [Download link]()|
-Dec 25-Jan 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1T7mSQ2kIAn_Cl8BDUn8SZr9ufLR-tFW5/view?usp=drive_link) |
-June 26-July 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1pkHtuCSbutikc-aP121GQ8P6j_aXO0f5/view?usp=drive_link) |
-| Exam Preparation Module 5 Notes | [Download link]()|
+| Exam Preparation Module 5 Notes | [Download link]()https://drive.google.com/file/d/1CZHzrZiq5d8x2ftOdUM1rgUQlZe1Tkjh/view?usp=drive_link|
 | Exam Preparation Notes Video Module-5| [Download link]()|
-Dec 25-Jan 26 Answer 9,10 |[Download link]() |
-June 26-July 26 Answer 9,10 |[Download link]() |
+| Question Paper and Answer | 1 |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1XiECA-W7783AP3hSsGRP4MAyKchY2bTl/view?usp=drive_link)| 
+Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1jquLwP3hppG2Ft39lTDk6lepWRqYpQop/view?usp=drive_link) |
+Dec 25-Jan 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1Qs_Cd-TfoYTQYpvjVYVFeMQ5pe1I4oZW/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1QYvNlgxeCNa30hBE88bmEzXLfz_a2veX/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/1QYvNlgxeCNa30hBE88bmEzXLfz_a2veX/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1T7mSQ2kIAn_Cl8BDUn8SZr9ufLR-tFW5/view?usp=drive_link) |
+Dec 25-Jan 26 Answer 9,10 |[Download link](https://drive.google.com/file/d/19wQkPg6r6x4OAH161-MOWn1rn6sNl53D/view?usp=drive_link) |
+| June 26-July 26 Question Paper| [Download link](https://drive.google.com/file/d/1mf3C_HhVIVK7byFphSpmvPv26M2-o2b3/view?usp=drive_link)| 
+June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1IktGnr8JOHnTx-OyFhPtsZNDLsakeOs2/view?usp=drive_link) |
+June 26-July 26 Question Answer 1,2 |[Download link](https://drive.google.com/file/d/1a8Gcuax2OeDz8wWzfYSk-SKY6VnQKCt4/view?usp=drive_link) |
+June 26-July 26 Answer 3,4 |[Download link](https://drive.google.com/file/d/1xgidB9cqfh29lPe7uVJ5RtadNqq010Xa/view?usp=drive_link) |
+June 26-July 26 Answer 5,6 |[Download link](https://drive.google.com/file/d/14C_UzSIIzf-72YFI00FKKDvRbUiR4YyE/view?usp=drive_link) |
+June 26-July 26 Answer 7,8 |[Download link](https://drive.google.com/file/d/1pkHtuCSbutikc-aP121GQ8P6j_aXO0f5/view?usp=drive_link) |
+June 26-July 26 Answer 9,10 |[Download link](https://drive.google.com/file/d/1eceNUovHiE3KVrBFbI5mAoZWPddPO_nL/view?usp=drive_link) |
 
 
 | BCS703 Cryptography and Network Security | Syllabus [Download link](https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link)|
