@@ -2,6 +2,31 @@
 
 ### promotional website for **7th Semester CS and IS and Design Branch 
 ### Previous Year Solved Questions 
+| BCS714A Deep Learning | Syllabus [Download link](https://drive.google.com/file/d/11C5fjUjmDdIkLDGcQg5Wv4O9dw0MV1o_/view?usp=drive_link)|
+| --- | --- |
+| Exam Preparation Notes Module-1| [Download link](https://drive.google.com/file/d/1Cki_uAtpAsJ_VpkG1dnHWjffcGYBnL1C/view?usp=drive_link)|
+| Exam Preparation Notes Module-2| [Download link](https://drive.google.com/file/d/1qVYQ_fkqdCUcuCYpY24frFmJcBorx6-v/view?usp=drive_link)|
+| Exam Preparation Notes Module-3| [Download link](https://drive.google.com/file/d/1NBFXdkSDyFhFFNRFjWt2c8_8Ab_B7_BI/view?usp=drive_link)|
+| Exam Preparation Notes Module-4| [Download link](https://drive.google.com/file/d/1M_z6rUigYZnXJXdUECG_DPI2K8wr_KgP/view?usp=drive_link)|
+| Exam Preparation Notes Module-5| [Download link](https://drive.google.com/file/d/18gXsEM_ATe99SbzoWgNC56cMWZi1qqLf/view?usp=drive_link)|
+| Exam Preparation Notes PPT Module-1| [Download link](https://docs.google.com/presentation/d/1kHT3NMYrvkT3SpOC7TnRgGO96fLChn0S/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
+| Exam Preparation Notes PPT Module-2| [Download link](https://docs.google.com/presentation/d/1XiTUg5AmVQ43qRF7OTRc8ZCimVz_fr4P/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
+| Exam Preparation Notes PPT Module-3| [Download link](https://docs.google.com/presentation/d/1E22sdy82bNfahCY2sdkCo18sXi9YV7fN/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
+| Exam Preparation Notes PPT Module-4| [Download link](https://docs.google.com/presentation/d/1hEBfRw28pxZD55KUZoPMWLTeAu5OWnMq/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
+| Exam Preparation Notes PPT Module-5| [Download link](https://docs.google.com/presentation/d/1S0eDh_TzuvgMOlZMBeYgKbw4A6y7v7Xr/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
+| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link]()|
+| Question Paper and Answer | 1 |
+| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/11UOerqwHv9Xp766qlsJW1sFMAggJ8myu/view?usp=drive_link)|  
+June 26-July 26 Answer|[Download link]() |
+| Question Paper and Answer | 2 |
+| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1PyDKS4YBirSOHbffDw2VTJcbtPHPqbAH/view?usp=drive_link)|  
+Dec 25-Jan 26 Answer|[Download link]() |
+
+
 | BCG701 Robotic Process Automation Design and Development(UiPath) Syllabus|[Download link](https://drive.google.com/file/d/1EXtE5-2kaPdv4A7BdkUeBnPmEFVC3yFp/view?usp=drive_link)| 
 | --- | --- |
 | Exam Preparation Notes | [Download link](https://drive.google.com/file/d/1vs9z1rXaGZW_yiPFVCygOrkSTiBrXnpy/view?usp=drive_link)|
@@ -190,24 +215,7 @@ June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1GN25mlos
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1baQ8gypMgTl4A6aUyXDJa2zlV16xm7zG/view?usp=drive_link) |
 
 
-| BCS714A Deep Learning | Syllabus [Download link](https://drive.google.com/file/d/11C5fjUjmDdIkLDGcQg5Wv4O9dw0MV1o_/view?usp=drive_link)|
-| --- | --- |
-| Question Paper and Answer | 1 |
-| June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/11UOerqwHv9Xp766qlsJW1sFMAggJ8myu/view?usp=drive_link)|  
-June 26-July 26 Answer|[Download link]() |
-June 26-July 26 Video Question Answer 1,2 |[Download link]() |
-June 26-July 26 Video Answer 3,4 |[Download link]() |
-June 26-July 26 Video Answer 5,6 |[Download link]() |
-June 26-July 26 Video Answer 7,8 |[Download link]() |
-June 26-July 26 Video Answer 9,10 |[Download link]() |
-| Question Paper and Answer | 2 |
-| Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1PyDKS4YBirSOHbffDw2VTJcbtPHPqbAH/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BCS714B Natural Langauge Processing | Syllabus [Download link](https://drive.google.com/file/d/1Zr6jhT1aPDf8LPwXiM-i3USBMvA5Smwo/view?usp=drive_link)|
 | --- | --- |
