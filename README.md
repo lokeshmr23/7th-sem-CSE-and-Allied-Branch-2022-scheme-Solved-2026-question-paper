@@ -170,10 +170,10 @@ June 26-July 26 Answer 9,10 |[Download link]() |
 | BCS703 Cryptography and Network Security | Syllabus [Download link](https://drive.google.com/file/d/18IjCuuqPHTxJka32kyjv19dPd8vqqqmj/view?usp=drive_link)|
 | --- | --- |
 | Text Book | [Download link](https://drive.google.com/file/d/1SC84OdSIwxtV4mPjQCUUU43cWjD2ccGG/view?usp=drive_link)|
-| Exam Preparation Module 1 Notes | [Download link]()|
-| Exam Preparation Module 2 Notes | [Download link]()|
-| Exam Preparation Module 3 Notes | [Download link]()|
-| Exam Preparation Module 4 Notes | [Download link]()|
+| Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1wks6skRHcrFIivYfyjWExoUdgM3U3yOG/view?usp=drive_link)|
+| Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1OMkJmC72vFv0Tm8tkoBdnervE0Ik_7Yw/view?usp=drive_link)|
+| Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/15YLnEr-2KYu-LQWZnjz0xsJyO4cbTccL/view?usp=drive_link)|
+| Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/15jAApuEOMUwWFEXkxYJ6K3o_U4vR-JYj/view?usp=drive_link)|
 | Exam Preparation Module 5 Notes | [Download link]()|
 | Exam Preparation Notes Video Module-1| [Download link]()|
 | Exam Preparation Notes Video Module-2| [Download link]()|
@@ -183,19 +183,10 @@ June 26-July 26 Answer 9,10 |[Download link]() |
 | Question Paper and Answer | 1 |
 | June 26-July 26 Question Paper | [Download link](https://drive.google.com/file/d/16oYEUgb6wCjaPMMnQfbFRmmYZJNptr0n/view?usp=drive_link)|  
 June 26-July 26 Answer|[Download link](https://drive.google.com/file/d/1GN25mlosg9UapIU9byHDuX25bw56MTyu/view?usp=drive_link) |
-June 26-July 26 Video Question Answer 1,2 |[Download link](https://youtu.be/qRIv0itSR7A) |
-June 26-July 26 Video Answer 3,4 |[Download link](https://youtu.be/RZy8evQBmAI) |
-June 26-July 26 Video Answer 5,6 |[Download link](https://youtu.be/bdzI7uNUYqo) |
-June 26-July 26 Video Answer 7,8 |[Download link](https://youtu.be/ETXlhHay4Zk) |
-June 26-July 26 Video Answer 9,10 |[Download link](https://youtu.be/ypT22kVq3fs) |
 | Question Paper and Answer | 2 |
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1UbSyLsgtlpxZUs58arcvgI6HB2jBFxP5/view?usp=drive_link)|  
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1baQ8gypMgTl4A6aUyXDJa2zlV16xm7zG/view?usp=drive_link) |
-Dec 25-Jan 26 Video Question Answer 1,2 |[Download link]() |
-Dec 25-Jan 26 Video Answer 3,4 |[Download link]() |
-Dec 25-Jan 26 Video Answer 5,6 |[Download link]() |
-Dec 25-Jan 26 Video Answer 7,8 |[Download link]() |
-Dec 25-Jan 26 Video Answer 9,10 |[Download link]() |
+
 
 | BCS714A Deep Learning | Syllabus [Download link](https://drive.google.com/file/d/11C5fjUjmDdIkLDGcQg5Wv4O9dw0MV1o_/view?usp=drive_link)|
 | --- | --- |
