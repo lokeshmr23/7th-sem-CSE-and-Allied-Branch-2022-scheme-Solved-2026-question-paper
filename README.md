@@ -177,7 +177,7 @@ June 26-July 26 Answer 9,10 |[Download link]() |
 | Exam Preparation Module 5 Notes | [Download link]()|
 | Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/ipbYQixCeko)|
 | Exam Preparation Notes Video Module-2| [Download link](https://youtu.be/r-0hKn0-kzk)|
-| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/EDWiv_N1mgY)|
 | Exam Preparation Notes Video Module-4| [Download link]()|
 | Exam Preparation Notes Video Module-5| [Download link]()|
 | Question Paper and Answer | 1 |
