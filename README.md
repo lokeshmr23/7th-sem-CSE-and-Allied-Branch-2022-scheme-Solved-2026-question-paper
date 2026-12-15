@@ -142,15 +142,16 @@ Dec 25-Jan 26 Answer 9,10 |[Download link](https://drive.google.com/file/d/1fjnJ
 | BIS703 Information and Network Security | Syllabus [Download link](https://drive.google.com/file/d/1AmkEQCvD6yA1w5HMrG-I_UkHF7D8h_dE/view?usp=drive_link)| 
 | --- | --- |
 | Exam Preparation Module 1 Notes | [Download link](https://drive.google.com/file/d/1zieMzcBjsHfJ4crNLjfZEtRQCxmMgGY_/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-1| [Download link](https://youtu.be/e-HvlvK9_K8)|
 | Exam Preparation Module 2 Notes | [Download link](https://drive.google.com/file/d/1LISMuAf2rAHa8EzY5N9hZ4EXA9vYsS3K/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-2| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part A| [Download link](https://youtu.be/xqns9Y4WXJI)|
+| Exam Preparation Notes Video Module-2 Part-B| [Download link](https://youtu.be/Drk2oP__qNg)|
 | Exam Preparation Module 3 Notes | [Download link](https://drive.google.com/file/d/1yFa57efhA9BprHinXbeJNl-waAO2407_/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/KwucFWU5O6Q)|
 | Exam Preparation Module 4 Notes | [Download link](https://drive.google.com/file/d/19tWj7hpyUWy_je3kWpwvL2yZktDhv1eA/view?usp=drive_link)|
-| Exam Preparation Notes Video Module-4| [Download link]()|
+| Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/_8_p88VsN40)|
 | Exam Preparation Module 5 Notes | [Download link]()https://drive.google.com/file/d/1CZHzrZiq5d8x2ftOdUM1rgUQlZe1Tkjh/view?usp=drive_link|
-| Exam Preparation Notes Video Module-5| [Download link]()|
+| Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/saZ03V7Tgn8)|
 | Question Paper and Answer | 1 |
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1XiECA-W7783AP3hSsGRP4MAyKchY2bTl/view?usp=drive_link)| 
 Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1jquLwP3hppG2Ft39lTDk6lepWRqYpQop/view?usp=drive_link) |
