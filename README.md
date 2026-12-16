@@ -29,7 +29,7 @@
 | Exam Preparation Notes Video Module-2 Part 9| [Download link](https://youtu.be/s2AFKORgXm0)|
 | Exam Preparation Notes Video Module-2 Part 10| [Download link](https://youtu.be/mi2El7cbYgI)|
 | Exam Preparation Notes Video Module-2 Part 11| [Download link](https://youtu.be/mUIVt1XZMQQ)|
-| Exam Preparation Notes Video Module-2 Part 12| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 12| [Download link](https://youtu.be/kY5fThev7Lc)|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
 | Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/9OIbaNWbkiM)|
 | Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/ihvO4FDlqww)|
