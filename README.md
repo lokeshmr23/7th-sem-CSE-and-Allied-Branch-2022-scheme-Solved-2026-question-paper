@@ -14,9 +14,10 @@
 | Exam Preparation Notes PPT Module-3| [Download link](https://docs.google.com/presentation/d/1E22sdy82bNfahCY2sdkCo18sXi9YV7fN/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
 | Exam Preparation Notes PPT Module-4| [Download link](https://docs.google.com/presentation/d/1hEBfRw28pxZD55KUZoPMWLTeAu5OWnMq/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
 | Exam Preparation Notes PPT Module-5| [Download link](https://docs.google.com/presentation/d/1S0eDh_TzuvgMOlZMBeYgKbw4A6y7v7Xr/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
-| Exam Preparation Notes Video Module-1| [Download link]()|
+| Exam Preparation Notes Video Module-1 Part 1| [Download link](https://youtu.be/-bmHP4Vv2JQ)|
+| Exam Preparation Notes Video Module-1 Part 2| [Download link](https://youtu.be/a_Vr6xVajo8)|
 | Exam Preparation Notes Video Module-2| [Download link]()|
-| Exam Preparation Notes Video Module-3| [Download link]()|
+| Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
 | Exam Preparation Notes Video Module-4| [Download link]()|
 | Exam Preparation Notes Video Module-5| [Download link]()|
 | Question Paper and Answer | 1 |
