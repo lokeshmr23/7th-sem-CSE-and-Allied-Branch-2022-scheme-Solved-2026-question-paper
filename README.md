@@ -20,7 +20,7 @@
 | Introduction 2 Preparation Notes Video Module-1 | [Download link](https://youtu.be/iODF08mP5KI)|
 | Exam Preparation Notes Video Module-2 Part 1| [Download link](https://youtu.be/U8TcY6f6_k4)|
 | Exam Preparation Notes Video Module-2 Part 2| [Download link](https://youtu.be/d31QxktbWXI)|
-| Exam Preparation Notes Video Module-2 Part 3| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 3| [Download link](https://youtu.be/SGKOcZ_yLts)|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
 | Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/9OIbaNWbkiM)|
 | Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/ihvO4FDlqww)|
@@ -29,7 +29,7 @@
 June 26-July 26 Answer|[Download link]() |
 | Question Paper and Answer | 2 |
 | Dec 25-Jan 26 Question Paper | [Download link](https://drive.google.com/file/d/1PyDKS4YBirSOHbffDw2VTJcbtPHPqbAH/view?usp=drive_link)|  
-Dec 25-Jan 26 Answer|[Download link]() |
+Dec 25-Jan 26 Answer|[Download link](https://drive.google.com/file/d/1I3eOJStpmJi6UAqJb0gnq-j8peMsnwvU/view?usp=drive_link) |
 
 
 | BCG701 Robotic Process Automation Design and Development(UiPath) Syllabus|[Download link](https://drive.google.com/file/d/1EXtE5-2kaPdv4A7BdkUeBnPmEFVC3yFp/view?usp=drive_link)| 
