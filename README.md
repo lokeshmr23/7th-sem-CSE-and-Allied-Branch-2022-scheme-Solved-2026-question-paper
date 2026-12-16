@@ -19,7 +19,7 @@
 | Introduction 1 Preparation Notes Video Module-1 | [Download link](https://youtu.be/DedyCBsLQ-w)|
 | Introduction 2 Preparation Notes Video Module-1 | [Download link](https://youtu.be/iODF08mP5KI)|
 | Exam Preparation Notes Video Module-2 Part 1| [Download link](https://youtu.be/U8TcY6f6_k4)|
-| Exam Preparation Notes Video Module-2 Part 2| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 2| [Download link](https://youtu.be/d31QxktbWXI)|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
 | Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/9OIbaNWbkiM)|
 | Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/ihvO4FDlqww)|
