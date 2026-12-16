@@ -21,6 +21,15 @@
 | Exam Preparation Notes Video Module-2 Part 1| [Download link](https://youtu.be/U8TcY6f6_k4)|
 | Exam Preparation Notes Video Module-2 Part 2| [Download link](https://youtu.be/d31QxktbWXI)|
 | Exam Preparation Notes Video Module-2 Part 3| [Download link](https://youtu.be/SGKOcZ_yLts)|
+| Exam Preparation Notes Video Module-2 Part 4| [Download link](https://youtu.be/qwaYJ1ybPxU)|
+| Exam Preparation Notes Video Module-2 Part 5| [Download link](https://youtu.be/OttXPbEQ-uY)|
+| Exam Preparation Notes Video Module-2 Part 6| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 7| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 8| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 9| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 10| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 11| [Download link]()|
+| Exam Preparation Notes Video Module-2 Part 12| [Download link]()|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
 | Exam Preparation Notes Video Module-4| [Download link](https://youtu.be/9OIbaNWbkiM)|
 | Exam Preparation Notes Video Module-5| [Download link](https://youtu.be/ihvO4FDlqww)|
