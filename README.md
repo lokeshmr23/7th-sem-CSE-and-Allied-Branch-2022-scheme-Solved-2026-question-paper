@@ -16,6 +16,8 @@
 | Exam Preparation Notes PPT Module-5| [Download link](https://docs.google.com/presentation/d/1S0eDh_TzuvgMOlZMBeYgKbw4A6y7v7Xr/edit?usp=drive_link&ouid=107142615087915453136&rtpof=true&sd=true)|
 | Exam Preparation Notes Video Module-1 Part 1| [Download link](https://youtu.be/-bmHP4Vv2JQ)|
 | Exam Preparation Notes Video Module-1 Part 2| [Download link](https://youtu.be/a_Vr6xVajo8)|
+| Introduction 1 Preparation Notes Video Module-1 | [Download link](https://youtu.be/DedyCBsLQ-w)|
+| Introduction 2 Preparation Notes Video Module-1 | [Download link](https://youtu.be/iODF08mP5KI)|
 | Exam Preparation Notes Video Module-2 Part 1| [Download link](https://youtu.be/U8TcY6f6_k4)|
 | Exam Preparation Notes Video Module-2 Part 2| [Download link]()|
 | Exam Preparation Notes Video Module-3| [Download link](https://youtu.be/2IvlkXYQqGI)|
